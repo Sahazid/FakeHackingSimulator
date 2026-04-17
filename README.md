@@ -1,4 +1,4 @@
-# 💻 Hacking Simulator (JavaScript Project)
+# 💻 Fake Hacking Simulator (JavaScript Project)
 
 A fun and interactive **terminal-style hacking simulator** built using HTML, CSS, and Vanilla JavaScript. This project mimics a fake hacking process with animated loading effects, randomized delays, and a dramatic final output.
 
